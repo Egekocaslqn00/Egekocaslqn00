@@ -1,6 +1,6 @@
 # Ege Koçaslan
 
-**Data Scientist & Machine Learning Engineer | B2B AI, Data Science & R&D**
+**AI Engineer | Data Scientist & Machine Learning Engineer | B2B AI, Data Science & R&D**
 
 I work on applied machine-learning and analytics problems, with a focus on **cold-start forecasting, time-series forecasting, transfer learning, system modeling, domain shift, data drift analysis, and model evaluation**. I am the founder of **AdNatural.ai**, an e-commerce analytics product.
 
