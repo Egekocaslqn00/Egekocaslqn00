@@ -26,6 +26,8 @@ Engagement scope, data access, deliverables, acceptance criteria, and timeline a
 
 This is a specific academic research case, not a data-drift deployment or a claim that every cold-start problem can be solved in two weeks.
 
+[Certificate of Participation (26 October 2026)](./references/Ege_Kocaslan_Certificate_of_Participation_26_October_2026.pdf) · [Letter of Recommendation (26 October 2026)](./references/Ege_Kocaslan_Letter_of_Recommendation_26_October_2026.pdf)
+
 ## Founder experience
 
 At AdNatural.ai, I have worked on an e-commerce analytics product with capabilities for advertising-spend and store-performance analysis, budget optimization, creative-fatigue monitoring, and ROAS alerts.
